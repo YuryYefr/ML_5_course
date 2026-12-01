@@ -1,0 +1,9 @@
+[project]
+name = "ml-5-course"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "jupyterlab>=4.6.6",
+    "matplotlib>=3.11.2",
+    "pandas>=3.1.2",
+]
